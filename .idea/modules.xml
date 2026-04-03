@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/calculation-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/calculation-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/candidate-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/candidate-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/candidate-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/candidate-service.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/job-offer-platform.iml" filepath="$PROJECT_DIR$/.idea/job-offer-platform.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/offer-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/offer-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/offer-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/offer-service.test.iml" />
+    </modules>
+  </component>
+</project>
